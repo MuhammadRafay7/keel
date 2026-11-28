@@ -7,6 +7,8 @@ import os
 from channels.routing import ProtocolTypeRouter
 from django.core.asgi import get_asgi_application
 
+import utils.transport
+import utils.session
 django_asgi_app = get_asgi_application()
 
 
